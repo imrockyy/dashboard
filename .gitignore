@@ -1,0 +1,2 @@
+# Ignore config with secret API keys
+config.js
